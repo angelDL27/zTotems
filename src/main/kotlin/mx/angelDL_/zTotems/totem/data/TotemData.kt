@@ -1,4 +1,4 @@
-package mx.angelDL_.zTotems.totem
+package mx.angelDL_.zTotems.totem.data
 
 import org.bukkit.inventory.ItemStack
 

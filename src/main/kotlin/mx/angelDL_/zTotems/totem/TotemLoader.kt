@@ -1,5 +1,8 @@
 package mx.angelDL_.zTotems.totem
 
+import mx.angelDL_.zTotems.totem.data.FollowParams
+import mx.angelDL_.zTotems.totem.data.TotemConfig
+import mx.angelDL_.zTotems.totem.data.TotemData
 import mx.angelDL_.zTotems.utils.ConfigManager
 import org.bukkit.Bukkit
 import org.bukkit.Material
