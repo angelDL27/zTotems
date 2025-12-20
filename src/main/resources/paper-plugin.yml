@@ -1,0 +1,6 @@
+name: zTotems
+version: '1.0'
+main: mx.angelDL_.zTotems.ZTotems
+api-version: '1.21'
+load: STARTUP
+authors: [ angelDL_ ]

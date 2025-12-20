@@ -1,0 +1,23 @@
+followParams:
+  offsetX: 0.0
+  offsetY: 0.6
+  friction: 0.10
+  gravity: 0.02
+
+totems:
+  - id: 1
+    displayName: "Totem of Fire"
+    texture: "http://textures.minecraft.net/texture/550a1b2c3d4e5f6a7b8c9d..." # Mojang texture URL
+    lore:
+      - "Un antiguo espíritu ardiente"
+      - "Se mueve detrás de ti y brilla"
+    glow: true
+    spawnRadius: 20.0
+
+  - id: 2
+    displayName: "Totem of Water"
+    texture: "http://textures.minecraft.net/texture/abcdef1234567890..."
+    lore:
+      - "La brisa del mar te acompaña"
+    glow: false
+    spawnRadius: 16.0
