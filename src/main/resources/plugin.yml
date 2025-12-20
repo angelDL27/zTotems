@@ -1,0 +1,12 @@
+name: zTotems
+main: mx.angelDL_.zTotems.ZTotems
+version: "1.0.0"
+api-version: "1.21"
+commands:
+  totem:
+    description: "Totem management command"
+    usage: "/totem <give|set|remove|getid|item|reload>"
+permissions:
+  ztotems.reload:
+    description: "Allows reloading totems"
+    default: op

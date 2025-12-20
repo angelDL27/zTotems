@@ -12,9 +12,8 @@ class CacheManager {
     fun getTotem(id: Int): TotemData?{
         return TotemCache.get(id)
     }
-    fun getAllTotem(): Collection<TotemData>?{
-        val datas: Collection<TotemData> = TotemCache.getAll()
-        if(datas.isEmpty()) return null
+    fun getAllTotem(): Collection<TotemData> {
         return TotemCache.getAll()
     }
+    fun clear() { TotemCache.clear() }
 }
